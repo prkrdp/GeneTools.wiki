@@ -22,7 +22,7 @@ This mod restricts all apparel to only be worn by pawns with a body type allowed
     </modExtensions>
 Note that you must both allow and force the body type. If the apparel has any "allowed" bodies (and all bodies are patched to allow vanilla bodies), then any pawn whose body type is not in that whitelist will not be allowed to wear that apparel. `<forcedBodyTypes>` is like a second whitelist that will block even allowed body types if they are not in it.
 
-## Restricting Apparel Based on Body Types
+## Restricting Apparel Based on Head Types
 
 Now when it comes to head types it works the exact same as the bodies, you would just replace `</allowedBodyTypes>` / `<forcedBodyTypes>` with `</allowedHeadTypes>` / `<forcedHeadTypes>` etc. 
 The mod should only restrict apparel by head types if it actually covers the head, so don't worry about that.  Chances are, your custom head type will not be different enough from vanilla heads that you don't want it to wear hats, and in that case you're going to want to patch ALL apparel to allow your heads. You can do that like so:
